@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BNBScripting",
@@ -22,8 +22,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BNBScripting",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BNBScripting.zip",
-            checksum: "ead5eaf1a318255e2bb6075eed7584d3bdb81a928c941beac13ea088dbe0958f"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BNBScripting.zip",
+            checksum: "6633eaf8d822fdf7c7efb9d81f624ef879ccdb860a1de08fcbb4bb1fb962954f"
         ),
     ]
 )
